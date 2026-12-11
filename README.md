@@ -12,6 +12,14 @@ I coordinate a four-person team available for remote project work. We’re inter
 
 For project inquiries, [message Rewas on LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) with the task, estimated volume, timeline, and budget.
 
+## Available for paid website and web application builds
+
+I coordinate a four-person team for custom builds, from requirements, sitemaps and wireframes through responsive frontend development, REST APIs, databases and integrations. Depending on scope, we can include CMS setup, authentication, admin workflows, checkout and payment webhooks, analytics, and technical SEO.
+
+We agree on written acceptance criteria before development. You can review a staging preview and sign off on agreed browser, accessibility and integration checks before launch. Handover includes the source repository, deployment instructions and an account ownership checklist. Maintenance can be scoped separately.
+
+Examples include [StayNest’s booking flows](https://github.com/Rewaskc02-lang/staynest), [CartOrchestrator’s payment integration](https://github.com/Rewaskc02-lang/CartOrchestrator), and [the live KookHealth demo](https://cookhealth.onrender.com/). For a paid project or agency partnership, [message Rewas on LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) with your scope, launch date and budget range.
+
 ## Open source · Kubernetes Headlamp
 
 **Four merged upstream fixes** across the Go backend and TypeScript frontend:
