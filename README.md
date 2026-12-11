@@ -1,10 +1,10 @@
-# Rewas Khatri
+# ![Rewas Khatri | Backend & Applied AI](./assets/profile-hero.svg)
 
-**Backend & applied AI developer · Kubernetes Headlamp contributor**
+**Kubernetes Headlamp contributor · Open to backend and applied AI internships**
 
-I’m a B.Tech Computer Science (AI & ML) student at Mirai School of Technology. I build Node.js and Python systems with a focus on what happens when data is missing, a dependency fails, or an AI tool touches a real workflow. I’m open to backend and applied AI internships.
+I’m a B.Tech Computer Science (AI & ML) student at Mirai School of Technology. I build Node.js and Python systems with a focus on what happens when data is missing, a dependency fails, or an AI tool touches a real workflow.
 
-[LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) · [Portfolio on Contra](https://contra.com/rewas_khatri_me3gf8lw/work)
+[Open source](#open-source--kubernetes-headlamp) · [Selected projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) · [Portfolio on Contra](https://contra.com/rewas_khatri_me3gf8lw/work)
 
 ## Open source · Kubernetes Headlamp
 
