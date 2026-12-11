@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="title description">
+  <title id="title">Rewas Khatri | Backend &amp; Applied AI</title>
+  <desc id="description">An engineering portfolio banner with a midnight navy background and muted lime blueprint accents.</desc>
+  <defs>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0V22" fill="none" stroke="#26394B" stroke-width="1"/>
+    </pattern>
+    <clipPath id="edge"><rect x="1" y="1" width="878" height="234" rx="12"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="234" rx="12" fill="#101827" stroke="#29374A" stroke-width="2"/>
+  <g clip-path="url(#edge)" aria-hidden="true">
+    <path d="M668 0H880V236H612L668 0Z" fill="#142132"/>
+    <path d="M668 0H880V236H612L668 0Z" fill="url(#grid)"/>
+    <path d="M668 0L612 236" fill="none" stroke="#344658"/>
+    <path d="M735 76L797 104V161L735 133Z" fill="#172637" stroke="#6F8496" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M735 76L798 49L859 76L797 104Z" fill="#1D302D" stroke="#B6E45F" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M797 104L859 76V133L797 161Z" fill="#182737" stroke="#6F8496" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M748 174L797 197L846 174M797 161V197M710 151H731M851 164H870" fill="none" stroke="#668194" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <path d="M731 76H717V57M859 76H874M797 197V211" fill="none" stroke="#B6E45F" stroke-opacity=".7" stroke-width="1.5"/>
+    <circle cx="717" cy="57" r="3" fill="#B6E45F"/>
+    <circle cx="797" cy="197" r="4" fill="#101827" stroke="#B6E45F" stroke-width="1.5"/>
+    <path d="M47 195H553" stroke="#33465B" stroke-width="1"/>
+    <path d="M47 195H108" stroke="#B6E45F" stroke-width="2"/>
+  </g>
+  <g font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif">
+    <text x="48" y="62" fill="#A7B7C8" font-size="16" font-weight="650" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+    <text x="44" y="126" fill="#F5F4EA" font-size="67" font-weight="760" letter-spacing="-3">Rewas Khatri</text>
+    <text x="47" y="173" fill="#B6E45F" font-size="39" font-weight="630" letter-spacing="-1">Backend &amp; Applied AI</text>
+  </g>
+</svg>
