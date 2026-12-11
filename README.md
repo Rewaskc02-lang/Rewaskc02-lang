@@ -10,7 +10,7 @@ I’m a B.Tech Computer Science (AI & ML) student at Mirai School of Technology.
 
 **Four merged upstream fixes** across the Go backend and TypeScript frontend:
 
-- **Helm API:** Returned an empty list instead of `null` when no charts are installed, keeping the response shape consistent. [#8969](https://github.com/kubernetes-sigs/headlamp/pull/8969)
+- **Helm API:** Returned an empty list instead of `null` when no charts match or no repositories are configured, keeping the response shape consistent. [#8969](https://github.com/kubernetes-sigs/headlamp/pull/8969)
 - **Kubernetes resource views:** Handled missing Pod and Namespace status fields in the resource map and namespace list. [#9129](https://github.com/kubernetes-sigs/headlamp/pull/9129) · [#9128](https://github.com/kubernetes-sigs/headlamp/pull/9128)
 - **Notifications:** Corrected React hook dependencies. [#7966](https://github.com/kubernetes-sigs/headlamp/pull/7966)
 
