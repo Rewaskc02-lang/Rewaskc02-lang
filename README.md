@@ -6,6 +6,12 @@ I’m a B.Tech Computer Science (AI & ML) student at Mirai School of Technology.
 
 [Open source](#open-source--kubernetes-headlamp) · [Selected projects](#selected-projects) · [LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) · [Portfolio on Contra](https://contra.com/rewas_khatri_me3gf8lw/work)
 
+## Available for paid AI data and evaluation projects
+
+I coordinate a four-person team available for remote project work. We’re interested in paid pilots for training-data preparation and QA, rubric-based LLM response scoring, and testing AI agent workflows. We can discuss a small batch with written acceptance criteria and one point of contact for progress and delivery.
+
+For project inquiries, [message Rewas on LinkedIn](https://www.linkedin.com/in/rewas-khatri-5ab924380/) with the task, estimated volume, timeline, and budget.
+
 ## Open source · Kubernetes Headlamp
 
 **Four merged upstream fixes** across the Go backend and TypeScript frontend:
