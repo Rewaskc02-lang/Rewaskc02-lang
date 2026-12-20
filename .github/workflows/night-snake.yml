@@ -1,0 +1,33 @@
+name: Refresh the night snake
+
+on:
+  schedule:
+    - cron: '37 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-snake
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Draw the public calendar and update the artwork branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/contents"
+          gh api "$api/scripts/night_snake.py?ref=$GITHUB_SHA" --jq .content | base64 --decode > night_snake.py
+          python3 night_snake.py > night-snake.svg
+          current=$(gh api "$api/night-snake.svg?ref=contribution-art" --jq .sha)
+          if [ "$(git hash-object night-snake.svg)" = "$current" ]; then
+            exit 0
+          fi
+          base64 -w0 night-snake.svg > content.txt
+          gh api --method PUT "$api/night-snake.svg" -f branch=contribution-art \
+            -f message="Refresh public contribution calendar" -f sha="$current" -F content=@content.txt --silent
