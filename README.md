@@ -1,6 +1,6 @@
 ![My pixel avatar on a ridge above a moonlit river, looking up as a shooting star crosses the sky.](./assets/ridge-relay.gif)
 
-<p align="center"><samp>✧ &nbsp; that’s me on the right. watch the sky at <a href="./assets/shooting-star.gif">00:13</a>.</samp></p>
+<p align="center"><samp>✧ &nbsp; that’s me on the right. watch the sky at <a href="./assets/shooting-star.gif"></a>.</samp></p>
 
 <h3 align="center">hey, i’m rewas</h3>
 
